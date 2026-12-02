@@ -1,0 +1,73 @@
+{
+ "baslik": "Türkiye'nin En Yüksek 5 Dağı",
+ "stil": "gece",
+ "onaylandi": true,
+ "aciklama": "Türkiye'nin en yüksek 5 dağı ve yükseklikleri. #shorts #türkiye #coğrafya",
+ "etiketler": [
+  "türkiye",
+  "dağlar",
+  "coğrafya",
+  "bilgi"
+ ],
+ "kaynaklar": [
+  "https://www.serka.gov.tr/assets/upload/dosyalar/agri-turizm-kesif-rehberi.pdf",
+  "https://goturkiye.com/tr/walking/dogu-anadolu",
+  "https://webdosya.csb.gov.tr/db/cis/edergi/7_State_Of_Environment_Report_Of_Turkiye/files/basic-html/page41.html",
+  "https://kureansiklopedi.com/en/detay/dag-nedir-25537"
+ ],
+ "sahneler": [
+  {
+   "tip": "giris",
+   "alt": "Kaç tanesini biliyorsun?",
+   "ekran": "Türkiye'nin En Yüksek 5 Dağı",
+   "seslendirme": "Türkiye'nin en yüksek beş dağı. Bakalım kaç tanesini biliyorsun."
+  },
+  {
+   "tip": "liste",
+   "sira": 5,
+   "ekran": "Erciyes Dağı",
+   "alt": "3.917 m",
+   "seslendirme": "Beşinci sırada Kayseri'nin simgesi Erciyes var. Kış sporlarının önemli merkezlerinden biri."
+  },
+  {
+   "tip": "liste",
+   "sira": 4,
+   "ekran": "Kaçkar Dağı",
+   "alt": "3.900 m üstü",
+   "seslendirme": "Dördüncü sırada Rize'deki Kaçkar Dağı. Doğu Karadeniz'in en yüksek zirvesi."
+  },
+  {
+   "tip": "liste",
+   "sira": 3,
+   "ekran": "Süphan Dağı",
+   "alt": "4.058 m",
+   "seslendirme": "Üçüncü sırada Bitlis'teki Süphan Dağı. Van Gölü'nün kuzeyinde yükselen bir volkan."
+  },
+  {
+   "tip": "liste",
+   "sira": 2,
+   "ekran": "Cilo Dağı",
+   "alt": "4.100 m üstü",
+   "seslendirme": "İkinci sırada Hakkari'deki Cilo Dağı. Zirvelerinde buzullar bulunuyor."
+  },
+  {
+   "tip": "quiz",
+   "soru": "Peki birinci hangisi?",
+   "secenekler": [
+    "Uludağ",
+    "Ağrı Dağı",
+    "Palandöken"
+   ],
+   "cevap": 1,
+   "bekleme": 3,
+   "seslendirme": "Peki birinci hangisi? Üç saniyen var.",
+   "cevap_seslendirme": "Cevap Ağrı Dağı. Beş bin yüz otuz yedi metreyle Türkiye'nin çatısı."
+  },
+  {
+   "tip": "kapanis",
+   "ekran": "Kaç tanesini bildin?",
+   "alt": "Yorumlara yaz",
+   "seslendirme": "Kaç tanesini bildin? Yorumlara yaz, daha fazlası için takip et."
+  }
+ ]
+}
